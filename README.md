@@ -69,7 +69,7 @@ pkg update && pkg upgrade
 pkg install python git
 git clone https://github.com/NandSkie/WIFI-JAMMER
 cd WIFI-JAMMER
-python run_1_47no.py
+python run.py
 ```
 
 ---
